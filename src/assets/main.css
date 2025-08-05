@@ -1,0 +1,183 @@
+@import './base.css';
+
+/* Geral */
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  /* font-weight: normal; */
+}
+
+body {
+  font-family: 'Urbanist', sans-serif;
+  color: #2A4B7C;
+  background-color: #F5F5F5;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* Header */
+
+.app-header {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+h1 {
+  color: #C76B39;
+  margin: 0;
+  font-size: 2.5em;
+}
+
+p {
+  color: #C76B39;
+  margin: 10px 0 0;
+  font-size: 1.1em;
+}
+
+/* Cityinfo */
+
+.city-info {
+  margin-top: 40px;
+}
+
+/* Category-filter */
+
+h2 {
+  text-align: center;
+  color: #E9B44C;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.category-filter {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.filter-button {
+  background-color: #2A4B7C;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 20px;
+  font-size: 1em;
+  font-weight: bold;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.filter-button:hover {
+  background-color: #E9B44C;
+  color: #fff;
+}
+
+/* PoiCard */
+
+.poi-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex; 
+  flex-direction: column;
+}
+
+.poi-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.poi-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.poi-content {
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; 
+}
+
+h3 {
+  margin-top: 0;
+  color: #C76B39;
+  font-size: 1.5em;
+}
+
+p {
+  color: #5C5C5C;
+  font-size: 1em;
+  margin: 10px 0 15px;
+  line-height: 1.5;
+  flex-grow: 1; 
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.poi-category {
+  display: inline-block;
+  background-color: #2a4b7c19;
+  color: #2A4B7C;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+/* PoiList */
+
+.poi-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* Botao saiba mais */
+.saiba-mais-btn {
+  background-color: #2A4B7C;
+  text-align: center;
+  color: #E9B44C;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.saiba-mais-btn:hover {
+  background-color: #E9B44C;
+  color: #2A4B7C;
+  text-decoration: none;
+  border-radius: 50px;
+}
